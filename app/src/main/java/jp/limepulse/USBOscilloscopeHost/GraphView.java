@@ -113,7 +113,7 @@ public class GraphView extends View {
 
         p_BiasArea.setARGB(20, 0, 255, 255);
         p_VTArea.setARGB(30, 255, 0, 0);
-        p_HTArea.setARGB(20, 0, 255, 0);
+        p_HTArea.setARGB(30, 0, 255, 0);
 
         p_IndicatorHTLine.setARGB(100, 0, 255, 0);
         p_IndicatorVTLine.setARGB(120, 255, 0, 0);
@@ -206,8 +206,8 @@ public class GraphView extends View {
 			}
 		}
 
-		c.drawRect(0, 0, (float)(width-1), (float)(h-1), p_frame);	// ògï`âÊ
-//		c.drawLine((float) widthCenter,0,(float) widthCenter,(float)height, p_frame);		// íÜêSê¸ï`âÊ
+		c.drawRect(0, 0, (float)(width-1), (float)(h-1), p_frame);	// ?g?`??
+//		c.drawLine((float) widthCenter,0,(float) widthCenter,(float)height, p_frame);		// ???S???`??
 //		c.drawLine(0,(float) heightCenter,(float) width,(float) heightCenter, p_frame);
 
 		//
@@ -483,7 +483,7 @@ public class GraphView extends View {
 	        super.onMeasure(w,h);
 	}
 
-	// The bottom is 0 ÅATop is 1
+	// The bottom is 0 ?ATop is 1
 	private void drawWaveform(Canvas c){
 
 		// error check
@@ -513,7 +513,7 @@ public class GraphView extends View {
 		wave[0] = 0f; 							// start x0 = 0
 		wave[1] = (float)(height * (1.0 - sample[0]));	// start y0
 
-		double fi = deltaI;		// floatÇÃindex
+		double fi = deltaI;		// float??index
 
 		// Set the coordinates
 		final int loop_stop = wave.length-4;
